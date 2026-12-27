@@ -1,0 +1,199 @@
+Loaded 600 simulated products from data/products.csv
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: Product ID: ID         NAME                               CATEGORY                    PRICE  RATING  POPULAR
+----------------------------------------------------------------------------------------------------
+F-00001    Compact Stroller White Model 1     Strollers             5800.00 MKD  2.2/5     622
+Total results: 1
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: Product ID: ID         NAME                               CATEGORY                    PRICE  RATING  POPULAR
+----------------------------------------------------------------------------------------------------
+F-00001    Compact Stroller White Model 1     Strollers             5800.00 MKD  2.2/5     622
+Total results: 1
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: Product ID: Product not found.
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: How many products? ID         NAME                               CATEGORY                    PRICE  RATING  POPULAR
+----------------------------------------------------------------------------------------------------
+F-00280    Baby Blanket Pink Model 28         Baby Textiles          450.00 MKD  2.0/5     472
+F-00430    Baby Blanket Pink Model 43         Baby Textiles          450.00 MKD  4.5/5      92
+F-00320    Baby Blanket Grey Model 32         Baby Textiles          550.00 MKD  3.9/5     378
+Total results: 3
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: How many products? ID         NAME                               CATEGORY                    PRICE  RATING  POPULAR
+----------------------------------------------------------------------------------------------------
+F-00027    Baby Bath Set Grey Model 3         Bath Accessories      2890.00 MKD  5.0/5     765
+F-00068    Feeding Set Grey Model 7           Feeding Sets          1790.00 MKD  5.0/5     779
+Total results: 2
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: How many products? F-00001 | Compact Stroller White Model 1 | searches: 2
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: Available dataset categories: Strollers, Car Seats, Highchairs, Walkers, Cribs, Swings, Bath Accessories, Feeding Sets, Ride-on Toys, Baby Textiles
+Category (blank means all): Minimum price (MKD): Maximum price (MKD): ID         NAME                               CATEGORY                    PRICE  RATING  POPULAR
+----------------------------------------------------------------------------------------------------
+F-00143    Baby Highchair Beige Model 15      Highchairs            2490.00 MKD  2.7/5     168
+F-00333    Baby Highchair Green Model 34      Highchairs            2490.00 MKD  4.8/5     912
+F-00353    Baby Highchair Grey Model 36       Highchairs            2490.00 MKD  4.4/5     475
+F-00533    Baby Highchair Green Model 54      Highchairs            2490.00 MKD  3.0/5     142
+F-00043    Baby Highchair Green Model 5       Highchairs            2590.00 MKD  4.5/5     701
+F-00263    Baby Highchair Blue Model 27       Highchairs            2590.00 MKD  4.9/5     328
+F-00123    Baby Highchair Grey Model 13       Highchairs            2690.00 MKD  2.8/5     591
+Total results: 7
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: New product ID: Product name: Category: Price (MKD): Rating (0-5): Popularity (0 or higher): Product added successfully.
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 601
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: ID to update: Current: DEMO-1     Demo Highchair                     Highchairs            2500.00 MKD  4.5/5      10
+Product name: Category: Price (MKD): Rating (0-5): Popularity (0 or higher): Product updated successfully.
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 601
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: Product ID: ID         NAME                               CATEGORY                    PRICE  RATING  POPULAR
+----------------------------------------------------------------------------------------------------
+DEMO-1     Updated Highchair                  Highchairs            2450.00 MKD  4.7/5      11
+Total results: 1
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 601
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: ID to remove: Product removed.
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: Product ID: Product not found.
+
+====================================================
+             FRISBEE PRODUCT SYSTEM
+             Catalog size: 600
+====================================================
+ 1. Add product             8. Highest rated products
+ 2. Update product          9. Cheapest products
+ 3. Remove product         10. Most expensive products
+ 4. Search by ID           11. Most frequently searched
+ 5. Search by name         12. Most popular products
+ 6. Filter products        13. BST vs HashST benchmark
+ 7. Sort products           0. Exit
+Select option: Thank you for using Frisbee Product System.

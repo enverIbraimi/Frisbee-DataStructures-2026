@@ -1,0 +1,601 @@
+id,name,category,price,rating,popularity
+F-00001,Compact Stroller White Model 1,Strollers,5800.00,2.2,622
+F-00002,Child Car Seat Blue Model 1,Car Seats,7300.00,3.1,469
+F-00003,Baby Highchair Green Model 1,Highchairs,4290.00,4.2,41
+F-00004,Baby Walker Blue Model 1,Walkers,2900.00,4.9,706
+F-00005,Baby Crib Beige Model 1,Cribs,10100.00,4.2,29
+F-00006,Electric Swing Grey Model 1,Swings,4590.00,3.5,921
+F-00007,Baby Bath Set White Model 1,Bath Accessories,2090.00,4.4,417
+F-00008,Feeding Set Beige Model 1,Feeding Sets,2190.00,3.4,349
+F-00009,Ride-on Car Green Model 1,Ride-on Toys,3300.00,4.1,394
+F-00010,Baby Blanket Pink Model 1,Baby Textiles,3150.00,3.5,977
+F-00011,Compact Stroller Green Model 2,Strollers,8000.00,3.1,933
+F-00012,Child Car Seat Grey Model 2,Car Seats,6200.00,3.7,929
+F-00013,Baby Highchair Blue Model 2,Highchairs,6190.00,4.6,505
+F-00014,Baby Walker Pink Model 2,Walkers,3800.00,2.8,545
+F-00015,Baby Crib Beige Model 2,Cribs,8700.00,2.5,223
+F-00016,Electric Swing Beige Model 2,Swings,6290.00,3.8,599
+F-00017,Baby Bath Set Blue Model 2,Bath Accessories,1190.00,3.6,104
+F-00018,Feeding Set Grey Model 2,Feeding Sets,3690.00,4.3,985
+F-00019,Ride-on Car Beige Model 2,Ride-on Toys,4300.00,3.3,855
+F-00020,Baby Blanket Blue Model 2,Baby Textiles,2850.00,3.8,192
+F-00021,Compact Stroller Grey Model 3,Strollers,4800.00,3.2,226
+F-00022,Child Car Seat Pink Model 3,Car Seats,3600.00,3.7,347
+F-00023,Baby Highchair Green Model 3,Highchairs,3690.00,4.1,314
+F-00024,Baby Walker Beige Model 3,Walkers,4000.00,3.8,748
+F-00025,Baby Crib Grey Model 3,Cribs,8400.00,3.5,137
+F-00026,Electric Swing Pink Model 3,Swings,4390.00,2.3,936
+F-00027,Baby Bath Set Grey Model 3,Bath Accessories,2890.00,5.0,765
+F-00028,Feeding Set Pink Model 3,Feeding Sets,4390.00,2.8,252
+F-00029,Ride-on Car Grey Model 3,Ride-on Toys,5800.00,3.3,26
+F-00030,Baby Blanket Blue Model 3,Baby Textiles,4050.00,4.0,296
+F-00031,Compact Stroller White Model 4,Strollers,7800.00,4.3,658
+F-00032,Child Car Seat Blue Model 4,Car Seats,5600.00,4.6,98
+F-00033,Baby Highchair Pink Model 4,Highchairs,4190.00,4.4,814
+F-00034,Baby Walker White Model 4,Walkers,2700.00,4.1,438
+F-00035,Baby Crib Blue Model 4,Cribs,8400.00,3.2,370
+F-00036,Electric Swing Green Model 4,Swings,4490.00,4.1,561
+F-00037,Baby Bath Set Pink Model 4,Bath Accessories,1890.00,2.9,629
+F-00038,Feeding Set Beige Model 4,Feeding Sets,1390.00,4.0,358
+F-00039,Ride-on Car Grey Model 4,Ride-on Toys,3200.00,3.9,492
+F-00040,Baby Blanket Green Model 4,Baby Textiles,2350.00,2.6,509
+F-00041,Compact Stroller Green Model 5,Strollers,8200.00,4.4,169
+F-00042,Child Car Seat White Model 5,Car Seats,4200.00,3.4,83
+F-00043,Baby Highchair Green Model 5,Highchairs,2590.00,4.5,701
+F-00044,Baby Walker White Model 5,Walkers,5600.00,3.6,854
+F-00045,Baby Crib Pink Model 5,Cribs,9900.00,2.4,180
+F-00046,Electric Swing Pink Model 5,Swings,6290.00,2.6,58
+F-00047,Baby Bath Set Blue Model 5,Bath Accessories,1090.00,3.2,636
+F-00048,Feeding Set Grey Model 5,Feeding Sets,3290.00,4.9,629
+F-00049,Ride-on Car Blue Model 5,Ride-on Toys,4600.00,2.3,317
+F-00050,Baby Blanket Blue Model 5,Baby Textiles,3350.00,2.6,30
+F-00051,Compact Stroller Blue Model 6,Strollers,7700.00,2.3,372
+F-00052,Child Car Seat Pink Model 6,Car Seats,4400.00,3.3,799
+F-00053,Baby Highchair White Model 6,Highchairs,3390.00,3.0,620
+F-00054,Baby Walker Pink Model 6,Walkers,4300.00,2.4,80
+F-00055,Baby Crib Blue Model 6,Cribs,10000.00,4.6,537
+F-00056,Electric Swing Pink Model 6,Swings,4690.00,2.2,106
+F-00057,Baby Bath Set White Model 6,Bath Accessories,1790.00,3.0,565
+F-00058,Feeding Set Green Model 6,Feeding Sets,3590.00,2.9,61
+F-00059,Ride-on Car Grey Model 6,Ride-on Toys,5000.00,2.2,224
+F-00060,Baby Blanket Green Model 6,Baby Textiles,850.00,3.2,262
+F-00061,Compact Stroller Beige Model 7,Strollers,7100.00,4.1,331
+F-00062,Child Car Seat Beige Model 7,Car Seats,5600.00,3.0,222
+F-00063,Baby Highchair White Model 7,Highchairs,6190.00,2.2,106
+F-00064,Baby Walker Green Model 7,Walkers,4900.00,3.5,730
+F-00065,Baby Crib Green Model 7,Cribs,7000.00,2.9,267
+F-00066,Electric Swing Beige Model 7,Swings,6090.00,2.3,502
+F-00067,Baby Bath Set Green Model 7,Bath Accessories,4190.00,2.5,510
+F-00068,Feeding Set Grey Model 7,Feeding Sets,1790.00,5.0,779
+F-00069,Ride-on Car Blue Model 7,Ride-on Toys,4800.00,3.9,461
+F-00070,Baby Blanket Green Model 7,Baby Textiles,1550.00,3.9,938
+F-00071,Compact Stroller Pink Model 8,Strollers,6300.00,4.8,913
+F-00072,Child Car Seat Pink Model 8,Car Seats,3700.00,4.0,530
+F-00073,Baby Highchair Pink Model 8,Highchairs,3690.00,2.9,836
+F-00074,Baby Walker Grey Model 8,Walkers,3300.00,2.6,211
+F-00075,Baby Crib Pink Model 8,Cribs,9800.00,3.0,1000
+F-00076,Electric Swing Beige Model 8,Swings,4890.00,4.4,419
+F-00077,Baby Bath Set White Model 8,Bath Accessories,1190.00,2.4,385
+F-00078,Feeding Set Grey Model 8,Feeding Sets,4390.00,4.5,620
+F-00079,Ride-on Car White Model 8,Ride-on Toys,6100.00,2.9,960
+F-00080,Baby Blanket Grey Model 8,Baby Textiles,2850.00,2.2,65
+F-00081,Compact Stroller Blue Model 9,Strollers,6600.00,2.4,245
+F-00082,Child Car Seat Beige Model 9,Car Seats,6600.00,3.7,594
+F-00083,Baby Highchair Green Model 9,Highchairs,2990.00,3.5,231
+F-00084,Baby Walker Green Model 9,Walkers,3000.00,2.2,317
+F-00085,Baby Crib Pink Model 9,Cribs,7500.00,3.0,830
+F-00086,Electric Swing White Model 9,Swings,6490.00,3.3,700
+F-00087,Baby Bath Set Green Model 9,Bath Accessories,2290.00,4.2,403
+F-00088,Feeding Set Blue Model 9,Feeding Sets,990.00,2.5,186
+F-00089,Ride-on Car White Model 9,Ride-on Toys,4600.00,4.2,770
+F-00090,Baby Blanket Beige Model 9,Baby Textiles,3850.00,4.3,1
+F-00091,Compact Stroller Beige Model 10,Strollers,7400.00,4.4,548
+F-00092,Child Car Seat White Model 10,Car Seats,6400.00,2.5,659
+F-00093,Baby Highchair Beige Model 10,Highchairs,3690.00,3.3,221
+F-00094,Baby Walker Green Model 10,Walkers,2800.00,2.5,948
+F-00095,Baby Crib Grey Model 10,Cribs,9200.00,3.9,95
+F-00096,Electric Swing Green Model 10,Swings,4790.00,4.8,768
+F-00097,Baby Bath Set Green Model 10,Bath Accessories,3090.00,3.7,903
+F-00098,Feeding Set Pink Model 10,Feeding Sets,990.00,4.0,293
+F-00099,Ride-on Car Green Model 10,Ride-on Toys,5300.00,2.2,117
+F-00100,Baby Blanket Beige Model 10,Baby Textiles,2350.00,4.0,201
+F-00101,Compact Stroller Green Model 11,Strollers,8100.00,4.6,546
+F-00102,Child Car Seat Pink Model 11,Car Seats,3600.00,4.1,893
+F-00103,Baby Highchair White Model 11,Highchairs,5390.00,4.5,310
+F-00104,Baby Walker Grey Model 11,Walkers,5400.00,2.7,69
+F-00105,Baby Crib Pink Model 11,Cribs,6900.00,2.3,609
+F-00106,Electric Swing Pink Model 11,Swings,5590.00,3.8,263
+F-00107,Baby Bath Set Blue Model 11,Bath Accessories,2290.00,4.3,346
+F-00108,Feeding Set Blue Model 11,Feeding Sets,690.00,2.1,698
+F-00109,Ride-on Car Blue Model 11,Ride-on Toys,6800.00,2.4,721
+F-00110,Baby Blanket Green Model 11,Baby Textiles,4250.00,3.7,688
+F-00111,Compact Stroller Pink Model 12,Strollers,7500.00,4.9,505
+F-00112,Child Car Seat Green Model 12,Car Seats,3500.00,3.7,435
+F-00113,Baby Highchair Pink Model 12,Highchairs,5590.00,3.4,656
+F-00114,Baby Walker Pink Model 12,Walkers,2200.00,3.2,445
+F-00115,Baby Crib Pink Model 12,Cribs,10100.00,4.4,827
+F-00116,Electric Swing Pink Model 12,Swings,5690.00,4.5,707
+F-00117,Baby Bath Set Blue Model 12,Bath Accessories,3890.00,4.6,810
+F-00118,Feeding Set Beige Model 12,Feeding Sets,4290.00,2.1,928
+F-00119,Ride-on Car Blue Model 12,Ride-on Toys,6400.00,2.0,672
+F-00120,Baby Blanket Green Model 12,Baby Textiles,3050.00,4.5,34
+F-00121,Compact Stroller Green Model 13,Strollers,7800.00,2.7,284
+F-00122,Child Car Seat Grey Model 13,Car Seats,4400.00,5.0,631
+F-00123,Baby Highchair Grey Model 13,Highchairs,2690.00,2.8,591
+F-00124,Baby Walker Blue Model 13,Walkers,4400.00,2.2,147
+F-00125,Baby Crib Green Model 13,Cribs,8800.00,3.5,589
+F-00126,Electric Swing Green Model 13,Swings,7090.00,4.4,378
+F-00127,Baby Bath Set White Model 13,Bath Accessories,2190.00,4.1,557
+F-00128,Feeding Set Green Model 13,Feeding Sets,2090.00,2.5,534
+F-00129,Ride-on Car Pink Model 13,Ride-on Toys,3900.00,3.0,120
+F-00130,Baby Blanket Green Model 13,Baby Textiles,2550.00,4.5,778
+F-00131,Compact Stroller Green Model 14,Strollers,7700.00,3.7,754
+F-00132,Child Car Seat Beige Model 14,Car Seats,6400.00,2.6,473
+F-00133,Baby Highchair White Model 14,Highchairs,5790.00,4.9,398
+F-00134,Baby Walker Green Model 14,Walkers,2900.00,2.5,504
+F-00135,Baby Crib Grey Model 14,Cribs,9900.00,4.8,539
+F-00136,Electric Swing Green Model 14,Swings,5490.00,2.2,48
+F-00137,Baby Bath Set Blue Model 14,Bath Accessories,2490.00,3.8,196
+F-00138,Feeding Set White Model 14,Feeding Sets,2690.00,2.0,695
+F-00139,Ride-on Car Green Model 14,Ride-on Toys,5800.00,4.4,373
+F-00140,Baby Blanket White Model 14,Baby Textiles,1350.00,2.2,282
+F-00141,Compact Stroller Green Model 15,Strollers,5600.00,4.0,376
+F-00142,Child Car Seat Blue Model 15,Car Seats,4500.00,2.5,760
+F-00143,Baby Highchair Beige Model 15,Highchairs,2490.00,2.7,168
+F-00144,Baby Walker Blue Model 15,Walkers,2900.00,3.3,407
+F-00145,Baby Crib Green Model 15,Cribs,7500.00,3.1,201
+F-00146,Electric Swing Pink Model 15,Swings,6490.00,2.3,47
+F-00147,Baby Bath Set Grey Model 15,Bath Accessories,1690.00,2.3,488
+F-00148,Feeding Set Grey Model 15,Feeding Sets,3990.00,2.2,481
+F-00149,Ride-on Car Grey Model 15,Ride-on Toys,5100.00,4.5,577
+F-00150,Baby Blanket Pink Model 15,Baby Textiles,1450.00,2.1,820
+F-00151,Compact Stroller White Model 16,Strollers,6900.00,3.6,116
+F-00152,Child Car Seat Blue Model 16,Car Seats,5400.00,2.1,550
+F-00153,Baby Highchair White Model 16,Highchairs,6290.00,4.9,226
+F-00154,Baby Walker Pink Model 16,Walkers,2900.00,3.3,593
+F-00155,Baby Crib Green Model 16,Cribs,8100.00,2.5,431
+F-00156,Electric Swing White Model 16,Swings,7190.00,2.2,705
+F-00157,Baby Bath Set White Model 16,Bath Accessories,4790.00,4.9,4
+F-00158,Feeding Set Pink Model 16,Feeding Sets,2990.00,2.3,817
+F-00159,Ride-on Car Grey Model 16,Ride-on Toys,5400.00,2.6,938
+F-00160,Baby Blanket Blue Model 16,Baby Textiles,1750.00,4.6,765
+F-00161,Compact Stroller Beige Model 17,Strollers,7400.00,2.9,678
+F-00162,Child Car Seat Green Model 17,Car Seats,4400.00,4.6,906
+F-00163,Baby Highchair White Model 17,Highchairs,2890.00,2.3,788
+F-00164,Baby Walker White Model 17,Walkers,2100.00,3.4,851
+F-00165,Baby Crib Grey Model 17,Cribs,8000.00,3.5,999
+F-00166,Electric Swing Blue Model 17,Swings,7690.00,2.6,820
+F-00167,Baby Bath Set Blue Model 17,Bath Accessories,2790.00,4.5,953
+F-00168,Feeding Set Pink Model 17,Feeding Sets,2790.00,3.9,993
+F-00169,Ride-on Car Grey Model 17,Ride-on Toys,4400.00,2.6,981
+F-00170,Baby Blanket Beige Model 17,Baby Textiles,3850.00,2.5,705
+F-00171,Compact Stroller Green Model 18,Strollers,6400.00,4.1,794
+F-00172,Child Car Seat Grey Model 18,Car Seats,4000.00,4.9,412
+F-00173,Baby Highchair Blue Model 18,Highchairs,5190.00,2.2,6
+F-00174,Baby Walker Blue Model 18,Walkers,2600.00,2.8,776
+F-00175,Baby Crib Green Model 18,Cribs,7700.00,3.9,848
+F-00176,Electric Swing Pink Model 18,Swings,7090.00,4.1,438
+F-00177,Baby Bath Set Blue Model 18,Bath Accessories,3390.00,2.8,216
+F-00178,Feeding Set Blue Model 18,Feeding Sets,2590.00,2.2,824
+F-00179,Ride-on Car Beige Model 18,Ride-on Toys,4300.00,4.5,433
+F-00180,Baby Blanket Blue Model 18,Baby Textiles,1550.00,3.9,899
+F-00181,Compact Stroller White Model 19,Strollers,8100.00,4.3,464
+F-00182,Child Car Seat Beige Model 19,Car Seats,6900.00,4.2,558
+F-00183,Baby Highchair Beige Model 19,Highchairs,4990.00,2.3,19
+F-00184,Baby Walker Blue Model 19,Walkers,5700.00,3.2,604
+F-00185,Baby Crib White Model 19,Cribs,7700.00,4.5,99
+F-00186,Electric Swing Pink Model 19,Swings,4590.00,4.4,324
+F-00187,Baby Bath Set Beige Model 19,Bath Accessories,1190.00,3.5,615
+F-00188,Feeding Set White Model 19,Feeding Sets,3990.00,3.7,850
+F-00189,Ride-on Car Beige Model 19,Ride-on Toys,5500.00,3.3,521
+F-00190,Baby Blanket Green Model 19,Baby Textiles,2250.00,3.4,296
+F-00191,Compact Stroller Green Model 20,Strollers,5000.00,2.9,865
+F-00192,Child Car Seat Green Model 20,Car Seats,6600.00,4.9,119
+F-00193,Baby Highchair Grey Model 20,Highchairs,2990.00,3.3,726
+F-00194,Baby Walker White Model 20,Walkers,3400.00,3.7,182
+F-00195,Baby Crib Green Model 20,Cribs,8200.00,2.1,264
+F-00196,Electric Swing Blue Model 20,Swings,6590.00,2.0,853
+F-00197,Baby Bath Set Beige Model 20,Bath Accessories,1090.00,4.3,663
+F-00198,Feeding Set White Model 20,Feeding Sets,4190.00,2.3,297
+F-00199,Ride-on Car Beige Model 20,Ride-on Toys,6800.00,3.9,276
+F-00200,Baby Blanket Beige Model 20,Baby Textiles,1050.00,3.1,533
+F-00201,Compact Stroller Blue Model 21,Strollers,7400.00,2.8,511
+F-00202,Child Car Seat Pink Model 21,Car Seats,3800.00,5.0,576
+F-00203,Baby Highchair Beige Model 21,Highchairs,3890.00,3.7,39
+F-00204,Baby Walker Pink Model 21,Walkers,3000.00,4.5,68
+F-00205,Baby Crib Grey Model 21,Cribs,7800.00,2.7,383
+F-00206,Electric Swing Beige Model 21,Swings,6390.00,4.6,7
+F-00207,Baby Bath Set Beige Model 21,Bath Accessories,3690.00,2.9,558
+F-00208,Feeding Set Blue Model 21,Feeding Sets,3790.00,4.0,418
+F-00209,Ride-on Car Beige Model 21,Ride-on Toys,5600.00,2.5,212
+F-00210,Baby Blanket Green Model 21,Baby Textiles,3450.00,3.8,42
+F-00211,Compact Stroller Blue Model 22,Strollers,8100.00,2.8,39
+F-00212,Child Car Seat White Model 22,Car Seats,5100.00,3.3,995
+F-00213,Baby Highchair Pink Model 22,Highchairs,3290.00,3.4,471
+F-00214,Baby Walker Grey Model 22,Walkers,5600.00,4.3,332
+F-00215,Baby Crib Blue Model 22,Cribs,9300.00,3.7,830
+F-00216,Electric Swing Green Model 22,Swings,7690.00,4.3,69
+F-00217,Baby Bath Set Grey Model 22,Bath Accessories,4790.00,2.4,972
+F-00218,Feeding Set Green Model 22,Feeding Sets,1090.00,3.8,940
+F-00219,Ride-on Car White Model 22,Ride-on Toys,5300.00,2.0,508
+F-00220,Baby Blanket Green Model 22,Baby Textiles,3250.00,3.4,524
+F-00221,Compact Stroller Pink Model 23,Strollers,4900.00,4.5,333
+F-00222,Child Car Seat White Model 23,Car Seats,5100.00,4.2,850
+F-00223,Baby Highchair Beige Model 23,Highchairs,3890.00,4.5,398
+F-00224,Baby Walker Grey Model 23,Walkers,5500.00,2.0,133
+F-00225,Baby Crib Pink Model 23,Cribs,10300.00,4.2,991
+F-00226,Electric Swing Green Model 23,Swings,5590.00,3.7,319
+F-00227,Baby Bath Set Grey Model 23,Bath Accessories,4390.00,3.5,14
+F-00228,Feeding Set Grey Model 23,Feeding Sets,4290.00,3.9,597
+F-00229,Ride-on Car Blue Model 23,Ride-on Toys,5300.00,2.2,156
+F-00230,Baby Blanket Blue Model 23,Baby Textiles,3150.00,5.0,311
+F-00231,Compact Stroller Blue Model 24,Strollers,7100.00,4.3,30
+F-00232,Child Car Seat Grey Model 24,Car Seats,6100.00,4.7,886
+F-00233,Baby Highchair White Model 24,Highchairs,3290.00,3.0,852
+F-00234,Baby Walker White Model 24,Walkers,5000.00,4.0,938
+F-00235,Baby Crib Grey Model 24,Cribs,10000.00,2.4,155
+F-00236,Electric Swing Beige Model 24,Swings,5990.00,2.0,863
+F-00237,Baby Bath Set Grey Model 24,Bath Accessories,4390.00,4.7,582
+F-00238,Feeding Set White Model 24,Feeding Sets,1790.00,4.6,391
+F-00239,Ride-on Car Pink Model 24,Ride-on Toys,3600.00,2.1,919
+F-00240,Baby Blanket White Model 24,Baby Textiles,1350.00,5.0,320
+F-00241,Compact Stroller Beige Model 25,Strollers,8200.00,2.3,298
+F-00242,Child Car Seat Beige Model 25,Car Seats,3900.00,5.0,846
+F-00243,Baby Highchair Grey Model 25,Highchairs,6290.00,2.1,337
+F-00244,Baby Walker Blue Model 25,Walkers,4200.00,2.1,843
+F-00245,Baby Crib White Model 25,Cribs,9300.00,4.0,137
+F-00246,Electric Swing Grey Model 25,Swings,5090.00,4.5,915
+F-00247,Baby Bath Set Beige Model 25,Bath Accessories,4490.00,4.9,413
+F-00248,Feeding Set Grey Model 25,Feeding Sets,4390.00,3.0,469
+F-00249,Ride-on Car Pink Model 25,Ride-on Toys,3300.00,3.8,829
+F-00250,Baby Blanket Blue Model 25,Baby Textiles,950.00,5.0,882
+F-00251,Compact Stroller Pink Model 26,Strollers,5800.00,4.5,28
+F-00252,Child Car Seat Green Model 26,Car Seats,4500.00,5.0,882
+F-00253,Baby Highchair Beige Model 26,Highchairs,4290.00,4.1,409
+F-00254,Baby Walker Green Model 26,Walkers,2700.00,2.3,392
+F-00255,Baby Crib White Model 26,Cribs,7300.00,4.7,307
+F-00256,Electric Swing Pink Model 26,Swings,5890.00,2.3,554
+F-00257,Baby Bath Set Pink Model 26,Bath Accessories,3690.00,2.5,125
+F-00258,Feeding Set Pink Model 26,Feeding Sets,2590.00,3.1,876
+F-00259,Ride-on Car Beige Model 26,Ride-on Toys,5200.00,3.9,774
+F-00260,Baby Blanket Beige Model 26,Baby Textiles,2050.00,2.9,989
+F-00261,Compact Stroller Green Model 27,Strollers,6600.00,3.4,420
+F-00262,Child Car Seat White Model 27,Car Seats,6500.00,3.4,561
+F-00263,Baby Highchair Blue Model 27,Highchairs,2590.00,4.9,328
+F-00264,Baby Walker Green Model 27,Walkers,3400.00,2.4,906
+F-00265,Baby Crib Beige Model 27,Cribs,10100.00,3.8,763
+F-00266,Electric Swing Pink Model 27,Swings,7690.00,2.5,30
+F-00267,Baby Bath Set Beige Model 27,Bath Accessories,3690.00,3.1,123
+F-00268,Feeding Set White Model 27,Feeding Sets,4590.00,3.2,608
+F-00269,Ride-on Car White Model 27,Ride-on Toys,3300.00,2.9,403
+F-00270,Baby Blanket White Model 27,Baby Textiles,1250.00,4.6,34
+F-00271,Compact Stroller White Model 28,Strollers,7800.00,4.3,888
+F-00272,Child Car Seat White Model 28,Car Seats,4000.00,4.5,391
+F-00273,Baby Highchair Beige Model 28,Highchairs,3590.00,2.3,909
+F-00274,Baby Walker Beige Model 28,Walkers,3200.00,3.9,441
+F-00275,Baby Crib White Model 28,Cribs,8200.00,2.6,883
+F-00276,Electric Swing Pink Model 28,Swings,7290.00,2.7,130
+F-00277,Baby Bath Set Pink Model 28,Bath Accessories,4690.00,3.6,509
+F-00278,Feeding Set Pink Model 28,Feeding Sets,2590.00,3.5,694
+F-00279,Ride-on Car Green Model 28,Ride-on Toys,4300.00,3.7,410
+F-00280,Baby Blanket Pink Model 28,Baby Textiles,450.00,2.0,472
+F-00281,Compact Stroller White Model 29,Strollers,8500.00,2.6,372
+F-00282,Child Car Seat Green Model 29,Car Seats,6700.00,4.4,563
+F-00283,Baby Highchair Blue Model 29,Highchairs,3090.00,4.9,586
+F-00284,Baby Walker Green Model 29,Walkers,4500.00,2.6,33
+F-00285,Baby Crib Blue Model 29,Cribs,10700.00,4.9,149
+F-00286,Electric Swing Beige Model 29,Swings,5790.00,3.7,819
+F-00287,Baby Bath Set Green Model 29,Bath Accessories,3990.00,3.4,323
+F-00288,Feeding Set Beige Model 29,Feeding Sets,1190.00,2.4,542
+F-00289,Ride-on Car Grey Model 29,Ride-on Toys,4900.00,3.5,583
+F-00290,Baby Blanket White Model 29,Baby Textiles,2950.00,2.8,77
+F-00291,Compact Stroller Green Model 30,Strollers,6400.00,4.5,972
+F-00292,Child Car Seat Grey Model 30,Car Seats,4300.00,2.9,757
+F-00293,Baby Highchair Pink Model 30,Highchairs,6290.00,2.1,376
+F-00294,Baby Walker Green Model 30,Walkers,2200.00,2.2,573
+F-00295,Baby Crib White Model 30,Cribs,8400.00,3.7,298
+F-00296,Electric Swing Beige Model 30,Swings,6390.00,2.8,185
+F-00297,Baby Bath Set Beige Model 30,Bath Accessories,1390.00,2.0,814
+F-00298,Feeding Set White Model 30,Feeding Sets,1190.00,4.4,741
+F-00299,Ride-on Car Green Model 30,Ride-on Toys,4400.00,4.1,524
+F-00300,Baby Blanket Pink Model 30,Baby Textiles,1650.00,4.9,660
+F-00301,Compact Stroller Green Model 31,Strollers,6500.00,2.0,860
+F-00302,Child Car Seat Grey Model 31,Car Seats,4300.00,3.1,6
+F-00303,Baby Highchair Green Model 31,Highchairs,4090.00,4.6,249
+F-00304,Baby Walker Green Model 31,Walkers,4700.00,3.4,801
+F-00305,Baby Crib Blue Model 31,Cribs,9100.00,2.7,366
+F-00306,Electric Swing Green Model 31,Swings,5590.00,2.9,510
+F-00307,Baby Bath Set Beige Model 31,Bath Accessories,3390.00,4.1,108
+F-00308,Feeding Set Green Model 31,Feeding Sets,3590.00,3.4,812
+F-00309,Ride-on Car Grey Model 31,Ride-on Toys,6200.00,2.1,81
+F-00310,Baby Blanket White Model 31,Baby Textiles,1750.00,3.3,168
+F-00311,Compact Stroller White Model 32,Strollers,6000.00,4.5,26
+F-00312,Child Car Seat Beige Model 32,Car Seats,4100.00,3.0,312
+F-00313,Baby Highchair White Model 32,Highchairs,4190.00,2.9,514
+F-00314,Baby Walker Green Model 32,Walkers,3300.00,4.1,874
+F-00315,Baby Crib Green Model 32,Cribs,8200.00,4.2,364
+F-00316,Electric Swing Blue Model 32,Swings,7690.00,4.2,765
+F-00317,Baby Bath Set Grey Model 32,Bath Accessories,3890.00,3.1,811
+F-00318,Feeding Set Green Model 32,Feeding Sets,3890.00,3.3,130
+F-00319,Ride-on Car Pink Model 32,Ride-on Toys,4500.00,4.9,562
+F-00320,Baby Blanket Grey Model 32,Baby Textiles,550.00,3.9,378
+F-00321,Compact Stroller Green Model 33,Strollers,5700.00,3.0,32
+F-00322,Child Car Seat Pink Model 33,Car Seats,5300.00,3.9,601
+F-00323,Baby Highchair Blue Model 33,Highchairs,5990.00,2.4,474
+F-00324,Baby Walker White Model 33,Walkers,4400.00,4.9,23
+F-00325,Baby Crib Pink Model 33,Cribs,9000.00,4.3,415
+F-00326,Electric Swing Pink Model 33,Swings,4990.00,4.6,37
+F-00327,Baby Bath Set Green Model 33,Bath Accessories,4890.00,3.4,196
+F-00328,Feeding Set Beige Model 33,Feeding Sets,990.00,4.5,7
+F-00329,Ride-on Car Green Model 33,Ride-on Toys,3700.00,2.5,423
+F-00330,Baby Blanket Grey Model 33,Baby Textiles,3650.00,3.5,23
+F-00331,Compact Stroller Green Model 34,Strollers,8700.00,4.6,957
+F-00332,Child Car Seat White Model 34,Car Seats,5600.00,2.7,488
+F-00333,Baby Highchair Green Model 34,Highchairs,2490.00,4.8,912
+F-00334,Baby Walker White Model 34,Walkers,2900.00,4.1,454
+F-00335,Baby Crib Pink Model 34,Cribs,8900.00,2.3,348
+F-00336,Electric Swing Beige Model 34,Swings,4490.00,2.2,979
+F-00337,Baby Bath Set Beige Model 34,Bath Accessories,2290.00,3.7,234
+F-00338,Feeding Set Green Model 34,Feeding Sets,1290.00,4.3,333
+F-00339,Ride-on Car Green Model 34,Ride-on Toys,6500.00,2.9,742
+F-00340,Baby Blanket White Model 34,Baby Textiles,1650.00,4.1,744
+F-00341,Compact Stroller Grey Model 35,Strollers,7400.00,2.0,842
+F-00342,Child Car Seat White Model 35,Car Seats,3700.00,2.6,366
+F-00343,Baby Highchair Beige Model 35,Highchairs,6190.00,4.0,222
+F-00344,Baby Walker White Model 35,Walkers,4900.00,2.8,666
+F-00345,Baby Crib Grey Model 35,Cribs,7700.00,4.4,174
+F-00346,Electric Swing Green Model 35,Swings,5390.00,3.2,970
+F-00347,Baby Bath Set Beige Model 35,Bath Accessories,2490.00,4.7,260
+F-00348,Feeding Set Pink Model 35,Feeding Sets,3390.00,4.6,179
+F-00349,Ride-on Car Beige Model 35,Ride-on Toys,3400.00,2.6,64
+F-00350,Baby Blanket Grey Model 35,Baby Textiles,1950.00,2.1,461
+F-00351,Compact Stroller Green Model 36,Strollers,7700.00,4.0,254
+F-00352,Child Car Seat Grey Model 36,Car Seats,6700.00,4.9,980
+F-00353,Baby Highchair Grey Model 36,Highchairs,2490.00,4.4,475
+F-00354,Baby Walker Blue Model 36,Walkers,3200.00,4.0,772
+F-00355,Baby Crib Blue Model 36,Cribs,8600.00,3.0,754
+F-00356,Electric Swing Grey Model 36,Swings,5290.00,3.1,570
+F-00357,Baby Bath Set Blue Model 36,Bath Accessories,3390.00,4.7,440
+F-00358,Feeding Set Green Model 36,Feeding Sets,1990.00,4.9,767
+F-00359,Ride-on Car Blue Model 36,Ride-on Toys,2900.00,2.0,585
+F-00360,Baby Blanket Grey Model 36,Baby Textiles,3650.00,4.6,473
+F-00361,Compact Stroller Beige Model 37,Strollers,7200.00,3.2,800
+F-00362,Child Car Seat Beige Model 37,Car Seats,7300.00,4.4,769
+F-00363,Baby Highchair White Model 37,Highchairs,5790.00,3.6,980
+F-00364,Baby Walker Pink Model 37,Walkers,4200.00,2.9,16
+F-00365,Baby Crib Pink Model 37,Cribs,7900.00,3.1,263
+F-00366,Electric Swing Green Model 37,Swings,5490.00,2.8,329
+F-00367,Baby Bath Set Grey Model 37,Bath Accessories,3790.00,4.8,577
+F-00368,Feeding Set Grey Model 37,Feeding Sets,3190.00,2.2,116
+F-00369,Ride-on Car Grey Model 37,Ride-on Toys,3300.00,3.4,114
+F-00370,Baby Blanket Blue Model 37,Baby Textiles,4250.00,2.6,198
+F-00371,Compact Stroller Pink Model 38,Strollers,5100.00,2.1,57
+F-00372,Child Car Seat Pink Model 38,Car Seats,4000.00,4.0,579
+F-00373,Baby Highchair Blue Model 38,Highchairs,2890.00,2.1,689
+F-00374,Baby Walker White Model 38,Walkers,2900.00,4.0,718
+F-00375,Baby Crib Blue Model 38,Cribs,8500.00,2.6,370
+F-00376,Electric Swing Beige Model 38,Swings,5690.00,3.9,228
+F-00377,Baby Bath Set Green Model 38,Bath Accessories,1190.00,2.6,254
+F-00378,Feeding Set Blue Model 38,Feeding Sets,3990.00,2.5,704
+F-00379,Ride-on Car White Model 38,Ride-on Toys,3900.00,2.9,167
+F-00380,Baby Blanket Grey Model 38,Baby Textiles,2350.00,4.2,895
+F-00381,Compact Stroller Blue Model 39,Strollers,8000.00,4.1,39
+F-00382,Child Car Seat Blue Model 39,Car Seats,5200.00,2.5,340
+F-00383,Baby Highchair Beige Model 39,Highchairs,5390.00,3.6,855
+F-00384,Baby Walker Blue Model 39,Walkers,5200.00,2.6,296
+F-00385,Baby Crib White Model 39,Cribs,10300.00,3.8,350
+F-00386,Electric Swing Grey Model 39,Swings,5790.00,4.3,446
+F-00387,Baby Bath Set Blue Model 39,Bath Accessories,2790.00,4.9,251
+F-00388,Feeding Set Green Model 39,Feeding Sets,1890.00,3.6,486
+F-00389,Ride-on Car White Model 39,Ride-on Toys,4000.00,3.5,425
+F-00390,Baby Blanket Green Model 39,Baby Textiles,550.00,2.2,270
+F-00391,Compact Stroller Green Model 40,Strollers,7700.00,3.5,993
+F-00392,Child Car Seat Pink Model 40,Car Seats,4300.00,4.4,977
+F-00393,Baby Highchair Grey Model 40,Highchairs,4290.00,5.0,221
+F-00394,Baby Walker Blue Model 40,Walkers,3300.00,2.2,544
+F-00395,Baby Crib Pink Model 40,Cribs,10700.00,4.2,322
+F-00396,Electric Swing Beige Model 40,Swings,6790.00,4.3,505
+F-00397,Baby Bath Set Grey Model 40,Bath Accessories,1790.00,3.4,478
+F-00398,Feeding Set Beige Model 40,Feeding Sets,2890.00,3.3,887
+F-00399,Ride-on Car White Model 40,Ride-on Toys,6500.00,2.0,801
+F-00400,Baby Blanket Green Model 40,Baby Textiles,3650.00,4.4,886
+F-00401,Compact Stroller White Model 41,Strollers,6300.00,3.3,451
+F-00402,Child Car Seat Grey Model 41,Car Seats,3600.00,2.2,282
+F-00403,Baby Highchair Beige Model 41,Highchairs,3790.00,3.2,849
+F-00404,Baby Walker Blue Model 41,Walkers,2000.00,3.6,410
+F-00405,Baby Crib Green Model 41,Cribs,9500.00,4.3,923
+F-00406,Electric Swing Beige Model 41,Swings,6790.00,3.8,644
+F-00407,Baby Bath Set Blue Model 41,Bath Accessories,1690.00,3.0,815
+F-00408,Feeding Set Grey Model 41,Feeding Sets,2090.00,4.9,434
+F-00409,Ride-on Car Blue Model 41,Ride-on Toys,5700.00,4.0,956
+F-00410,Baby Blanket Green Model 41,Baby Textiles,4250.00,4.2,344
+F-00411,Compact Stroller Grey Model 42,Strollers,6400.00,3.1,533
+F-00412,Child Car Seat Blue Model 42,Car Seats,5600.00,3.3,70
+F-00413,Baby Highchair Green Model 42,Highchairs,3090.00,3.9,433
+F-00414,Baby Walker Green Model 42,Walkers,2500.00,4.4,963
+F-00415,Baby Crib Blue Model 42,Cribs,7700.00,3.9,604
+F-00416,Electric Swing Pink Model 42,Swings,5290.00,3.6,442
+F-00417,Baby Bath Set Blue Model 42,Bath Accessories,3290.00,4.4,961
+F-00418,Feeding Set Blue Model 42,Feeding Sets,1690.00,3.6,422
+F-00419,Ride-on Car Pink Model 42,Ride-on Toys,4100.00,2.5,927
+F-00420,Baby Blanket White Model 42,Baby Textiles,2550.00,3.6,122
+F-00421,Compact Stroller White Model 43,Strollers,5700.00,3.0,698
+F-00422,Child Car Seat Grey Model 43,Car Seats,6800.00,2.9,399
+F-00423,Baby Highchair Blue Model 43,Highchairs,2890.00,4.2,479
+F-00424,Baby Walker Green Model 43,Walkers,5300.00,4.1,711
+F-00425,Baby Crib Grey Model 43,Cribs,8400.00,4.8,528
+F-00426,Electric Swing Blue Model 43,Swings,5590.00,2.9,618
+F-00427,Baby Bath Set Beige Model 43,Bath Accessories,1690.00,2.9,276
+F-00428,Feeding Set Beige Model 43,Feeding Sets,1090.00,4.4,199
+F-00429,Ride-on Car Pink Model 43,Ride-on Toys,5900.00,3.8,776
+F-00430,Baby Blanket Pink Model 43,Baby Textiles,450.00,4.5,92
+F-00431,Compact Stroller White Model 44,Strollers,5600.00,5.0,154
+F-00432,Child Car Seat Grey Model 44,Car Seats,3600.00,4.9,14
+F-00433,Baby Highchair Green Model 44,Highchairs,3790.00,3.2,329
+F-00434,Baby Walker Green Model 44,Walkers,4900.00,3.1,301
+F-00435,Baby Crib Blue Model 44,Cribs,8600.00,3.6,680
+F-00436,Electric Swing Beige Model 44,Swings,5490.00,3.6,724
+F-00437,Baby Bath Set Beige Model 44,Bath Accessories,3590.00,4.2,358
+F-00438,Feeding Set Grey Model 44,Feeding Sets,2290.00,2.9,570
+F-00439,Ride-on Car Pink Model 44,Ride-on Toys,6000.00,2.4,297
+F-00440,Baby Blanket Blue Model 44,Baby Textiles,2550.00,4.1,958
+F-00441,Compact Stroller Grey Model 45,Strollers,8300.00,4.6,63
+F-00442,Child Car Seat Green Model 45,Car Seats,7300.00,3.3,532
+F-00443,Baby Highchair Blue Model 45,Highchairs,3390.00,4.7,783
+F-00444,Baby Walker Green Model 45,Walkers,2100.00,3.8,604
+F-00445,Baby Crib Blue Model 45,Cribs,10000.00,4.7,0
+F-00446,Electric Swing Grey Model 45,Swings,6890.00,2.8,212
+F-00447,Baby Bath Set White Model 45,Bath Accessories,4790.00,3.4,190
+F-00448,Feeding Set White Model 45,Feeding Sets,1790.00,5.0,482
+F-00449,Ride-on Car Beige Model 45,Ride-on Toys,5700.00,2.2,651
+F-00450,Baby Blanket Pink Model 45,Baby Textiles,1650.00,3.8,321
+F-00451,Compact Stroller Grey Model 46,Strollers,5800.00,2.7,306
+F-00452,Child Car Seat Blue Model 46,Car Seats,3500.00,3.0,979
+F-00453,Baby Highchair Grey Model 46,Highchairs,5090.00,2.2,879
+F-00454,Baby Walker White Model 46,Walkers,2100.00,2.9,302
+F-00455,Baby Crib Grey Model 46,Cribs,10700.00,3.6,52
+F-00456,Electric Swing Pink Model 46,Swings,4690.00,2.6,935
+F-00457,Baby Bath Set Grey Model 46,Bath Accessories,4090.00,3.2,685
+F-00458,Feeding Set Blue Model 46,Feeding Sets,4390.00,3.5,301
+F-00459,Ride-on Car Green Model 46,Ride-on Toys,3700.00,3.7,523
+F-00460,Baby Blanket White Model 46,Baby Textiles,1850.00,3.3,974
+F-00461,Compact Stroller White Model 47,Strollers,8000.00,2.1,767
+F-00462,Child Car Seat Blue Model 47,Car Seats,4700.00,4.8,512
+F-00463,Baby Highchair Grey Model 47,Highchairs,4690.00,2.1,848
+F-00464,Baby Walker Beige Model 47,Walkers,5500.00,3.1,936
+F-00465,Baby Crib Blue Model 47,Cribs,10600.00,3.1,517
+F-00466,Electric Swing Grey Model 47,Swings,4490.00,3.1,774
+F-00467,Baby Bath Set Green Model 47,Bath Accessories,4990.00,2.9,473
+F-00468,Feeding Set Beige Model 47,Feeding Sets,2290.00,3.3,289
+F-00469,Ride-on Car White Model 47,Ride-on Toys,3300.00,3.3,53
+F-00470,Baby Blanket Grey Model 47,Baby Textiles,3550.00,2.4,514
+F-00471,Compact Stroller Blue Model 48,Strollers,8200.00,3.3,992
+F-00472,Child Car Seat Beige Model 48,Car Seats,5800.00,2.3,434
+F-00473,Baby Highchair Beige Model 48,Highchairs,5190.00,3.0,124
+F-00474,Baby Walker Beige Model 48,Walkers,2700.00,2.4,163
+F-00475,Baby Crib Blue Model 48,Cribs,10500.00,2.8,122
+F-00476,Electric Swing Blue Model 48,Swings,4090.00,2.9,845
+F-00477,Baby Bath Set Grey Model 48,Bath Accessories,4490.00,2.5,285
+F-00478,Feeding Set Green Model 48,Feeding Sets,2090.00,3.2,477
+F-00479,Ride-on Car Grey Model 48,Ride-on Toys,4100.00,2.0,551
+F-00480,Baby Blanket Beige Model 48,Baby Textiles,850.00,4.1,553
+F-00481,Compact Stroller Beige Model 49,Strollers,5400.00,4.4,538
+F-00482,Child Car Seat Pink Model 49,Car Seats,4400.00,2.0,858
+F-00483,Baby Highchair Grey Model 49,Highchairs,4990.00,2.2,283
+F-00484,Baby Walker Grey Model 49,Walkers,4900.00,2.6,731
+F-00485,Baby Crib Green Model 49,Cribs,9900.00,4.2,233
+F-00486,Electric Swing Blue Model 49,Swings,4590.00,2.3,3
+F-00487,Baby Bath Set White Model 49,Bath Accessories,2890.00,2.8,712
+F-00488,Feeding Set Blue Model 49,Feeding Sets,2890.00,4.2,690
+F-00489,Ride-on Car White Model 49,Ride-on Toys,5300.00,3.5,58
+F-00490,Baby Blanket Blue Model 49,Baby Textiles,1750.00,3.0,757
+F-00491,Compact Stroller White Model 50,Strollers,6800.00,2.6,149
+F-00492,Child Car Seat Green Model 50,Car Seats,5400.00,2.5,839
+F-00493,Baby Highchair Blue Model 50,Highchairs,3690.00,3.9,320
+F-00494,Baby Walker Pink Model 50,Walkers,4600.00,3.9,882
+F-00495,Baby Crib Grey Model 50,Cribs,7600.00,2.5,201
+F-00496,Electric Swing Beige Model 50,Swings,5790.00,3.3,283
+F-00497,Baby Bath Set Blue Model 50,Bath Accessories,3390.00,2.4,339
+F-00498,Feeding Set Grey Model 50,Feeding Sets,2990.00,2.5,596
+F-00499,Ride-on Car Pink Model 50,Ride-on Toys,6100.00,2.0,212
+F-00500,Baby Blanket Grey Model 50,Baby Textiles,3150.00,2.7,563
+F-00501,Compact Stroller Green Model 51,Strollers,4800.00,4.1,872
+F-00502,Child Car Seat Blue Model 51,Car Seats,5900.00,2.4,340
+F-00503,Baby Highchair Pink Model 51,Highchairs,4790.00,4.2,380
+F-00504,Baby Walker Grey Model 51,Walkers,3100.00,3.6,651
+F-00505,Baby Crib Green Model 51,Cribs,8300.00,3.3,251
+F-00506,Electric Swing Grey Model 51,Swings,6890.00,3.6,729
+F-00507,Baby Bath Set Beige Model 51,Bath Accessories,2090.00,3.6,261
+F-00508,Feeding Set Green Model 51,Feeding Sets,990.00,2.7,480
+F-00509,Ride-on Car White Model 51,Ride-on Toys,6800.00,2.6,803
+F-00510,Baby Blanket Grey Model 51,Baby Textiles,3850.00,3.8,367
+F-00511,Compact Stroller Green Model 52,Strollers,7000.00,4.9,361
+F-00512,Child Car Seat White Model 52,Car Seats,5000.00,4.5,966
+F-00513,Baby Highchair Blue Model 52,Highchairs,5790.00,4.6,314
+F-00514,Baby Walker Grey Model 52,Walkers,1900.00,4.9,171
+F-00515,Baby Crib Grey Model 52,Cribs,10500.00,4.7,916
+F-00516,Electric Swing Green Model 52,Swings,4690.00,3.6,801
+F-00517,Baby Bath Set Pink Model 52,Bath Accessories,3090.00,4.5,856
+F-00518,Feeding Set Blue Model 52,Feeding Sets,3590.00,4.4,48
+F-00519,Ride-on Car Beige Model 52,Ride-on Toys,5400.00,3.7,701
+F-00520,Baby Blanket Green Model 52,Baby Textiles,2850.00,2.6,923
+F-00521,Compact Stroller Green Model 53,Strollers,5300.00,3.1,670
+F-00522,Child Car Seat Green Model 53,Car Seats,6600.00,4.4,411
+F-00523,Baby Highchair White Model 53,Highchairs,3590.00,2.2,307
+F-00524,Baby Walker Pink Model 53,Walkers,2100.00,4.0,36
+F-00525,Baby Crib Pink Model 53,Cribs,9600.00,2.6,918
+F-00526,Electric Swing Grey Model 53,Swings,7590.00,2.5,830
+F-00527,Baby Bath Set Green Model 53,Bath Accessories,2890.00,2.0,523
+F-00528,Feeding Set Beige Model 53,Feeding Sets,2590.00,3.5,1
+F-00529,Ride-on Car Grey Model 53,Ride-on Toys,5700.00,3.8,400
+F-00530,Baby Blanket Grey Model 53,Baby Textiles,2450.00,2.4,70
+F-00531,Compact Stroller Grey Model 54,Strollers,7600.00,2.3,463
+F-00532,Child Car Seat Green Model 54,Car Seats,6000.00,3.5,502
+F-00533,Baby Highchair Green Model 54,Highchairs,2490.00,3.0,142
+F-00534,Baby Walker Pink Model 54,Walkers,5500.00,2.8,727
+F-00535,Baby Crib Beige Model 54,Cribs,9200.00,2.6,982
+F-00536,Electric Swing Pink Model 54,Swings,4290.00,2.5,197
+F-00537,Baby Bath Set Green Model 54,Bath Accessories,3890.00,3.2,159
+F-00538,Feeding Set Green Model 54,Feeding Sets,1890.00,4.5,889
+F-00539,Ride-on Car Pink Model 54,Ride-on Toys,5500.00,2.3,533
+F-00540,Baby Blanket Grey Model 54,Baby Textiles,2850.00,3.6,493
+F-00541,Compact Stroller Beige Model 55,Strollers,6300.00,4.2,701
+F-00542,Child Car Seat White Model 55,Car Seats,4400.00,3.9,291
+F-00543,Baby Highchair Blue Model 55,Highchairs,5190.00,2.9,455
+F-00544,Baby Walker White Model 55,Walkers,5600.00,4.7,324
+F-00545,Baby Crib Green Model 55,Cribs,8400.00,2.7,668
+F-00546,Electric Swing Pink Model 55,Swings,6590.00,2.7,335
+F-00547,Baby Bath Set Green Model 55,Bath Accessories,1190.00,3.6,851
+F-00548,Feeding Set Grey Model 55,Feeding Sets,3290.00,4.1,631
+F-00549,Ride-on Car Pink Model 55,Ride-on Toys,4100.00,3.1,10
+F-00550,Baby Blanket Green Model 55,Baby Textiles,1050.00,4.4,768
+F-00551,Compact Stroller White Model 56,Strollers,6600.00,4.5,89
+F-00552,Child Car Seat Beige Model 56,Car Seats,6400.00,3.8,966
+F-00553,Baby Highchair Pink Model 56,Highchairs,5190.00,2.8,856
+F-00554,Baby Walker Green Model 56,Walkers,5400.00,3.7,836
+F-00555,Baby Crib Pink Model 56,Cribs,8200.00,4.0,702
+F-00556,Electric Swing Pink Model 56,Swings,6790.00,2.0,858
+F-00557,Baby Bath Set Blue Model 56,Bath Accessories,1490.00,2.4,141
+F-00558,Feeding Set White Model 56,Feeding Sets,690.00,2.2,67
+F-00559,Ride-on Car White Model 56,Ride-on Toys,3700.00,3.2,453
+F-00560,Baby Blanket Blue Model 56,Baby Textiles,1050.00,4.6,842
+F-00561,Compact Stroller Pink Model 57,Strollers,5200.00,3.6,14
+F-00562,Child Car Seat Green Model 57,Car Seats,3800.00,4.0,482
+F-00563,Baby Highchair Green Model 57,Highchairs,5090.00,3.6,697
+F-00564,Baby Walker Grey Model 57,Walkers,3600.00,2.7,288
+F-00565,Baby Crib Pink Model 57,Cribs,7000.00,3.8,844
+F-00566,Electric Swing White Model 57,Swings,5090.00,3.5,182
+F-00567,Baby Bath Set Beige Model 57,Bath Accessories,1990.00,3.9,841
+F-00568,Feeding Set Green Model 57,Feeding Sets,1990.00,3.2,107
+F-00569,Ride-on Car Blue Model 57,Ride-on Toys,4900.00,2.5,423
+F-00570,Baby Blanket Beige Model 57,Baby Textiles,3450.00,2.8,117
+F-00571,Compact Stroller Green Model 58,Strollers,5200.00,3.5,451
+F-00572,Child Car Seat Blue Model 58,Car Seats,5000.00,2.5,738
+F-00573,Baby Highchair White Model 58,Highchairs,4190.00,4.6,5
+F-00574,Baby Walker Blue Model 58,Walkers,5300.00,2.2,99
+F-00575,Baby Crib Blue Model 58,Cribs,8700.00,4.9,319
+F-00576,Electric Swing Green Model 58,Swings,7690.00,2.8,939
+F-00577,Baby Bath Set Grey Model 58,Bath Accessories,1090.00,3.1,462
+F-00578,Feeding Set Grey Model 58,Feeding Sets,4590.00,4.8,144
+F-00579,Ride-on Car Blue Model 58,Ride-on Toys,5300.00,3.2,742
+F-00580,Baby Blanket Pink Model 58,Baby Textiles,1150.00,4.3,634
+F-00581,Compact Stroller Beige Model 59,Strollers,5500.00,4.0,397
+F-00582,Child Car Seat White Model 59,Car Seats,4500.00,3.4,233
+F-00583,Baby Highchair Grey Model 59,Highchairs,4590.00,4.1,798
+F-00584,Baby Walker Pink Model 59,Walkers,4600.00,3.9,588
+F-00585,Baby Crib Pink Model 59,Cribs,10600.00,5.0,831
+F-00586,Electric Swing Pink Model 59,Swings,5090.00,3.7,707
+F-00587,Baby Bath Set Grey Model 59,Bath Accessories,4390.00,4.4,16
+F-00588,Feeding Set Blue Model 59,Feeding Sets,3090.00,4.3,355
+F-00589,Ride-on Car Blue Model 59,Ride-on Toys,4400.00,2.1,475
+F-00590,Baby Blanket Beige Model 59,Baby Textiles,2750.00,2.5,348
+F-00591,Compact Stroller White Model 60,Strollers,4800.00,4.5,531
+F-00592,Child Car Seat Grey Model 60,Car Seats,4600.00,4.4,700
+F-00593,Baby Highchair White Model 60,Highchairs,3790.00,2.1,382
+F-00594,Baby Walker Blue Model 60,Walkers,2400.00,3.8,361
+F-00595,Baby Crib Grey Model 60,Cribs,9600.00,2.6,634
+F-00596,Electric Swing White Model 60,Swings,7590.00,2.2,203
+F-00597,Baby Bath Set Blue Model 60,Bath Accessories,3290.00,4.4,330
+F-00598,Feeding Set Grey Model 60,Feeding Sets,4290.00,2.1,486
+F-00599,Ride-on Car Blue Model 60,Ride-on Toys,3500.00,4.9,266
+F-00600,Baby Blanket Blue Model 60,Baby Textiles,3750.00,4.4,438

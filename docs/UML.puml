@@ -1,0 +1,85 @@
+@startuml
+skinparam classAttributeIconSize 0
+class Product {
+  - id: String
+  - name: String
+  - category: String
+  - price: double
+  - rating: double
+  - popularity: int
+  + Product(id, name, category, price, rating, popularity)
+  + getId(): String
+  + getName(): String
+  + getCategory(): String
+  + getPrice(): double
+  + getRating(): double
+  + getPopularity(): int
+  + toCsv(): String
+}
+class ProductCatalog {
+  - byId: SeparateChainingHashST
+  - byName: SeparateChainingHashST
+  - byPrice: RedBlackBST
+  - searchCounts: SeparateChainingHashST
+  + add(p: Product): void
+  + update(p: Product): boolean
+  + remove(id: String): boolean
+  + searchById(id: String): Product
+  + searchByName(name: String): List
+  + filter(category, min, max): List
+  + sorted(comparator): Product[]
+  + cheapest(k: int): List
+  + highestRated(k: int): List
+  + mostExpensive(k: int): List
+  + mostPopular(k: int): List
+  + mostSearched(k: int): List
+}
+class MergeSorter {
+  + {static} sort(products, comparator): void
+  - {static} sort(a, aux, lo, hi, comparator): void
+  - {static} merge(a, aux, lo, mid, hi, comparator): void
+}
+class CsvLoader {
+  + {static} load(path): ProductCatalog
+}
+class DatasetGenerator {
+  + {static} generate(size, seed): List
+  + {static} write(path, products): void
+}
+class Main {
+  - catalog: ProductCatalog
+  - scanner: Scanner
+  + {static} main(args): void
+  - run(): void
+}
+class AlgorithmBenchmark {
+  + {static} runAndSave(path): void
+}
+class ProjectTests {
+  + {static} main(args): void
+}
+class "SeparateChainingHashST" as Hash <<algs4>>
+class "RedBlackBST" as RBT <<algs4>>
+class "BST" as BST <<algs4>>
+class "MinPQ" as MinPQ <<algs4>>
+class "MaxPQ" as MaxPQ <<algs4>>
+Main --> ProductCatalog
+Main ..> CsvLoader
+Main ..> AlgorithmBenchmark
+ProductCatalog "1" o-- "*" Product : indexes
+ProductCatalog ..> MergeSorter
+ProductCatalog --> Hash
+ProductCatalog --> RBT
+ProductCatalog ..> MinPQ
+ProductCatalog ..> MaxPQ
+MergeSorter ..> Product
+CsvLoader ..> ProductCatalog
+CsvLoader ..> Product
+DatasetGenerator ..> Product
+AlgorithmBenchmark ..> DatasetGenerator
+AlgorithmBenchmark ..> BST
+AlgorithmBenchmark ..> Hash
+ProjectTests ..> ProductCatalog
+ProjectTests ..> CsvLoader
+ProjectTests ..> MergeSorter
+@enduml

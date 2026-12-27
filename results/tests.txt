@@ -1,0 +1,13 @@
+PASS 1: Add and ID lookup
+PASS 2: Exact and partial name searches
+PASS 3: Duplicate ID rejected
+PASS 4: Update price/name indexes and preserve search count
+PASS 5: Remove existing and unknown IDs
+PASS 6: Category and inclusive range with duplicate price
+PASS 7: Merge sort by price, rating and popularity
+PASS 8: MinPQ and MaxPQ rankings
+PASS 9: Frequency counts track only successful user searches
+PASS 10: Empty catalog, unknown input and invalid fields
+PASS 11: CSV dataset contains at least 500 rows and 10 categories
+PASS 12: Generator and malformed CSV validation
+PASS: 12 of 12 tests

@@ -1,0 +1,25 @@
+digraph UML {
+  graph [rankdir=TB, bgcolor="white", pad=".2", nodesep=".45", ranksep=".65", fontname="Arial", splines=polyline];
+  node [shape=record, style="filled", fillcolor="#fff8ed", color="#d97706", fontname="Arial", fontsize=11, margin=".10,.08"];
+  edge [color="#475569", fontname="Arial", fontsize=9, arrowsize=.8];
+  Main [label="{Main|- catalog: ProductCatalog\l- scanner: Scanner\l|+ main(args)\l- run()\l}"];
+  Catalog [label="{ProductCatalog|- byId: SeparateChainingHashST\l- byName: SeparateChainingHashST\l- byPrice: RedBlackBST\l- searchCounts: SeparateChainingHashST\l|+ add(product)\l+ update(product)\l+ remove(id)\l+ searchById(id)\l+ searchByName(name)\l+ filter(category, min, max)\l+ sorted(comparator)\l+ cheapest(k)\l+ highestRated(k)\l+ mostExpensive(k)\l+ mostPopular(k)\l+ mostSearched(k)\l}"];
+  Product [label="{Product|- id: String\l- name: String\l- category: String\l- price: double\l- rating: double\l- popularity: int\l|+ Product(...)\l+ getId() / getName()\l+ getCategory() / getPrice()\l+ getRating() / getPopularity()\l+ toCsv()\l}"];
+  Merge [label="{MergeSorter|+ sort(products, comparator)\l- sort(a, aux, lo, hi, comparator)\l- merge(a, aux, lo, mid, hi, comparator)\l}"];
+  Loader [label="{CsvLoader|+ load(path): ProductCatalog\l}"];
+  Generator [label="{DatasetGenerator|+ generate(size, seed): List\l+ write(path, products)\l}"];
+  Benchmark [label="{AlgorithmBenchmark|+ runAndSave(path)\l}"];
+  Tests [label="{ProjectTests|+ main(args)\l}"];
+  Alg [shape=record, fillcolor="#e6f0fa", color="#517eaa", label="{Princeton algs4 library|SeparateChainingHashST\lRedBlackBST\lBST\lMinPQ\lMaxPQ\l}"];
+  Main -> Catalog [arrowhead=vee, label="uses"];
+  Main -> Loader [style=dashed, arrowhead=open];
+  Main -> Benchmark [style=dashed, arrowhead=open];
+  Catalog -> Product [dir=both, arrowtail=odiamond, arrowhead=none, label="1 : many"];
+  Catalog -> Merge [style=dashed, arrowhead=open];
+  Catalog -> Alg [arrowhead=vee];
+  Loader -> Catalog [style=dashed, arrowhead=open];
+  Generator -> Product [style=dashed, arrowhead=open];
+  Benchmark -> Generator [style=dashed, arrowhead=open];
+  Benchmark -> Alg [style=dashed, arrowhead=open];
+  Tests -> Catalog [style=dashed, arrowhead=open];
+}
