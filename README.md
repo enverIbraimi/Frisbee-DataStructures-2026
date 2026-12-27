@@ -116,7 +116,7 @@ sections. Results vary depending on hardware, JVM and load.
 
 ## GitHub and academic submission
 
-GitHub repository: **[REPLACE WITH YOUR OWN GITHUB REPOSITORY URL]**.
+GitHub repository: GitHub repository:https://github.com/enverIbraimi/Frisbee-DataStructures-2026.
 
 Create your individual repository and commit your work as you review, run and
 improve it. Do not invent earlier commit history. Replace the repository URL in
